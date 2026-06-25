@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rehman Jewellers | Premium Custom Jewelry Sialkot</title>
+    <!-- Premium Google Fonts matching your exact design typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0A0A0A;
+            --bg-deep-card: #121212;
+            --bg-light: #fbfbfa;
+            --gold-accent: #D4AF37;
+            --text-light: #ffffff;
+            --text-dark: #1c1c1c;
+            --text-muted: #a0a0a0;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- Header Navigation (image_3dcfa5.png) --- */
+        header {
+            background-color: #ffffff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+        }
+        .brand-logo h1 {
+            font-family: var(--font-serif);
+            font-size: 1.85rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--text-dark);
+        }
+        .brand-logo span {
+            display: block;
+            font-size: 0.65rem;
+            color: #757575;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: color 0.3s;
+        }
+        nav a:hover, nav a.active {
+            color: var(--gold-accent);
+        }
+        .nav-right-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-dark);
+        }
+        .top-nav-whatsapp-btn {
+            background-color: var(--gold-accent);
+            color: var(--text-dark);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 2px;
+        }
+
+        /* --- Hero Section Split Layout (image_3dcfa5.png) --- */
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: calc(100vh - 85px);
+            background-color: #0d0d0c;
+        }
+        .hero-image-side {
+            background: url('https://images.unsplash.com/photo-1610030469668-93535c17b6b3?auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+            position: relative;
+        }
+        .hero-text-side {
+            padding: 80px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .heritage-badge {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 15px;
+            width: fit-content;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .heritage-badge .num {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--gold-accent);
+            display: block;
+            line-height: 1;
+        }
+        .heritage-badge .lbl {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+        }
+        .hero-text-side .tagline {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--gold-accent);
+            margin-bottom: 20px;
+        }
+        .hero-text-side h2 {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .hero-text-side h2 em {
+            font-style: italic;
+            color: var(--gold-accent);
+        }
+        .hero-text-side p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+        }
+        .btn-primary {
+            background-color: var(--gold-accent);
+            color: var(--text-dark);
+            padding: 16px 32px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: opacity 0.3s;
+        }
+        .btn-secondary {
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--text-light);
+            padding: 16px 32px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: background 0.3s;
+        }
+        .btn-secondary:hover {
+            background-color: rgba(255,255,255,0.05);
+        }
+
+        /* --- Bridal Speciality Banner Section (image_3dcf2c.png) --- */
+        .bridal-speciality-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: #0A0A0A;
+            border-top: 1px solid #1a1a1a;
+        }
+        .bridal-img-side {
+            background: url('https://images.unsplash.com/photo-1605001011156-cbf0b0f67a51?auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+            min-height: 600px;
+        }
+        .bridal-text-side {
+            padding: 80px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .bridal-text-side .sub {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--gold-accent);
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--gold-accent);
+            width: fit-content;
+            padding-bottom: 5px;
+        }
+        .bridal-text-side h3 {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+        .bridal-text-side h3 em {
+            color: var(--gold-accent);
+            font-style: italic;
+        }
+        .bridal-text-side p {
+            color: #b0b0b0;
+            font-size: 1.05rem;
+            margin-bottom: 35px;
+        }
+        .features-list {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+        .features-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: #dcdcdc;
+        }
+        .features-list li::before {
+            content: "✓";
+            color: var(--gold-accent);
+            font-weight: bold;
+        }
+
+        /* --- Quote Banner Section (image_3dcf64.png) --- */
+        .quote-section {
+            background-color: #080808;
+            padding: 100px 10%;
+            text-align: center;
+            border-top: 1px solid #1a1a1a;
+            border-bottom: 1px solid #1a1a1a;
+        }
+        .quote-section blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            font-style: italic;
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            line-height: 1.3;
+            color: #f0f0f0;
+        }
+        .quote-section blockquote em {
+            font-style: normal;
+            font-family: var(--font-serif);
+        }
+        .quote-author {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--gold-accent);
+        }
+
+        /* --- Value Propositions Grid (image_3dcf64.png) --- */
+        .props-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+        .prop-card {
+            padding: 20px;
+        }
+        .prop-card .icon {
+            color: var(--gold-accent);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .prop-card h4 {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .prop-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* --- Gallery Collections Grid (image_3dcf85.png) --- */
+        .collections-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        .collections-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 40px;
+        }
+        .collections-header .top-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--gold-accent);
+            display: block;
+            margin-bottom: 10px;
+        }
+        .collections-header h3 {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            font-weight: 400;
+        }
+        .action-link {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid var(--gold-accent);
+            padding-bottom: 5px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #1a1a1a;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.03);
+        }
+        .card-tag {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: var(--gold-accent);
+            color: var(--text-dark);
+            padding: 6px 12px;
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            z-index: 2;
+        }
+
+        /* --- Interactive Design Your Own Component (image_3dcbe8.png) --- */
+        .configurator-anchor {
+            background-color: #0f0f0f;
+            border-top: 2px solid var(--gold-accent);
+            padding: 90px 0;
+        }
+        .workspace-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 40px;
+        }
+        .form-panel-card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 2px;
+            color: var(--text-dark);
+        }
+        .section-headline {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 15px;
+            font-weight: 500;
+        }
+        .form-group {
+            margin-bottom: 25px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 10px;
+            color: #111111;
+        }
+        select, input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #cccccc;
+            background-color: #ffffff;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            border-radius: 0;
+            outline: none;
+            color: var(--text-dark);
+        }
+        select:focus, input[type="text"]:focus {
+            border-color: var(--gold-accent);
+        }
+        .sticky-summary-card {
+            background-color: #ffffff;
+            border: 1px solid #eaeaea;
+            padding: 35px;
+            border-radius: 2px;
+            color: var(--text-dark);
+            height: fit-content;
+            position: sticky;
+            top: 40px;
+        }
+        .sticky-summary-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 10px;
+            font-weight: 500;
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 0;
+            border-bottom: 1px dashed #eaeaea;
+            font-size: 0.9rem;
+        }
+        .summary-row span.lbl {
+            color: #666666;
+        }
+        .summary-row span.val {
+            font-weight: 600;
+        }
+        .market-notice-box {
+            background-color: #fbf9f3;
+            border-left: 3px solid var(--gold-accent);
+            padding: 18px;
+            margin: 25px 0;
+            font-size: 0.82rem;
+            color: #5c5237;
+            line-height: 1.6;
+        }
+        .whatsapp-cta-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 18px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            border-radius: 2px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .whatsapp-cta-btn:hover {
+            background-color: #1ebd58;
+        }
+
+        /* --- Footer Section --- */
+        footer {
+            background-color: #050505;
+            padding: 40px 5%;
+            text-align: center;
+            border-top: 1px solid #111111;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+        }
+
+        /* Responsive Viewports */
+        @media (max-width: 950px) {
+            .hero-section, .bridal-speciality-section, .workspace-container, .gallery-grid, .props-grid {
+                grid-template-columns: 1fr;
+            }
+            .props-grid { gap: 10px; }
+            header { flex-direction: column; gap: 15px; }
+            .hero-text-side h2, .bridal-text-side h3 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation Grid Layout (image_3dcfa5.png) -->
+    <header>
+        <div class="brand-logo">
+            <h1>Rehman Jewellers</h1>
+            <span>Est. 2014 • Chobara, Sialkot, Pakistan</span>
+        </div>
+        <nav>
+            <a href="#">Collections</a>
+            <a href="#">Bridal</a>
+            <a href="#customizer" class="active">Design Your Own</a>
+            <a href="#">About</a>
+        </nav>
+        <div class="nav-right-actions">
+            <button class="icon-btn">🔍</button>
+            <button class="icon-btn">❤️</button>
+            <a href="https://wa.me/923009442707" class="top-nav-whatsapp-btn">💬 Whatsapp</a>
+        </div>
+    </header>
+
+    <!-- Main Banner Intro Section (image_3dcfa5.png) -->
+    <section class="hero-section">
+        <div class="hero-image-side"></div>
+        <div class="hero-text-side">
+            <div class="heritage-badge">
+                <span class="num">10</span>
+                <span class="lbl">Years</span>
+            </div>
+            <span class="tagline">10 Years of Master Craftsmanship</span>
+            <h2>Where Gold<br><em>Becomes</em> Heritage</h2>
+            <p>Handcrafted bridal sets, fine casual rings, and bespoke custom pieces — forged in Sialkot, worn across generations.</p>
+            <div class="hero-buttons">
+                <a href="#customizer" class="btn-primary">Design Your Own →</a>
+                <a href="#" class="btn-secondary">View Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridal Wear Speciality Presentation (image_3dcf2c.png) -->
+    <section class="bridal-speciality-section">
+        <div class="bridal-text-side">
+            <span class="sub">Bridal Speciality</span>
+            <h3>Your Wedding<br>Jewelry, <em>Your Story</em></h3>
+            <p>From engagement to valima — we craft complete bridal sets tailored to your outfit colour, weight preference, and budget. Every bride leaves with a hallmark certificate.</p>
+            <ul class="features-list">
+                <li>Personalized consultation with master jeweller</li>
+                <li>Trial fitting before final delivery</li>
+                <li>22K & 24K options for every occasion</li>
+            </ul>
+            <a href="#customizer" class="btn-primary" style="width: fit-content;">Start Your Bridal Order →</a>
+        </div>
+        <div class="bridal-img-side"></div>
+    </section>
+
+    <!-- Master Goldsmith Philosophical Quote Unit (image_3dcf64.png) -->
+    <section class="quote-section">
+        <blockquote>"Gold is patient. We are its keepers — turning raw metal into moments that outlive us."</blockquote>
+        <div class="quote-author">— Master Goldsmith, Rehman Jewellers · Sialkot</div>
+    </section>
+
+    <!-- Value Matrix Segment (image_3dcf64.png) -->
+    <section class="props-grid">
+        <div class="prop-card">
+            <div class="icon">🏅</div>
+            <h4>BIS Hallmarked</h4>
+            <p>Every piece certified for purity and weight by an independent assay office.</p>
+        </div>
+        <div class="prop-card">
+            <div class="icon">💎</div>
+            <h4>Conflict-Free Stones</h4>
+            <p>Ethically sourced zircons and diamonds traceable to certified origins.</p>
+        </div>
+        <div class="prop-card">
+            <div class="icon">✨</div>
+            <h4>Lifetime Polish</h4>
+            <p>Complimentary polishing and maintenance service for all purchases.</p>
+        </div>
+        <div class="prop-card">
+            <div class="icon">📦</div>
+            <h4>Made to Order</h4>
+            <p>2–4 week crafting window. Delivered to your door across Pakistan.</p>
+        </div>
+    </section>
+
+    <!-- Image Highlights Gallery Grid Layout (image_3dcf85.png) -->
+    <section class="collections-section">
+        <div class="collections-header">
+            <div>
+                <span class="top-tag">Our Collections</span>
+                <h3>Crafted to Endure</h3>
+            </div>
+            <a href="#customizer" class="action-link">Request Custom Piece →</a>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <span class="card-tag">Bestseller</span>
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80" alt="Bridal Gold Layout">
+            </div>
+            <div class="gallery-item">
+                <span class="card-tag">New Arrivals</span>
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=500&q=80" alt="Casual Ring Wear">
+            </div>
+            <div class="gallery-item">
+                <span class="card-tag">Custom Available</span>
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80" alt="Gold Earrings">
+            </div>
+        </div>
+    </section>
+
+    <!-- Clean, Price-Free Order Configurator Interface Module (image_3dcbe8.png) -->
+    <section class="configurator-anchor" id="customizer">
+        <div class="workspace-container">
+            
+            <!-- Left Panel Dropdowns -->
+            <div class="form-panel-card">
+                <h2 class="section-headline">Jewelry Configurator</h2>
+                
+                <div class="form-group">
+                    <label for="jewelryType">Select Jewelry Type</label>
+                    <select id="jewelryType" onchange="syncInteractiveFormSummary()">
+                        <option value="Bridal Set">Bridal Set / Heavy Suite</option>
+                        <option value="Casual Ring">Casual Ring / Engagement Band</option>
+                        <option value="Earrings">Artisanal Earrings / Jhumkas</option>
+                        <option value="Bangles">Traditional Bangles / Kara</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goldKarat">Gold Purity Selection</label>
+                    <select id="goldKarat" onchange="syncInteractiveFormSummary()">
+                        <option value="22K Gold">22 Karat (Standard Jewelry Selection)</option>
+                        <option value="24K Pure Gold">24 Karat (Pure Casting)</option>
+                        <option value="18K Gold">18 Karat (Diamond Setting)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goldWeight">Approximate Intended Weight</label>
+                    <select id="goldWeight" onchange="syncInteractiveFormSummary()">
+                        <option value="1 Tola">1 Tola</option>
+                        <option value="2 Tolas">2 Tolas</option>
+                        <option value="3 Tolas">3 Tolas</option>
+                        <option value="5 Tolas">5 Tolas (Bridal Scale)</option>
+                        <option value="Custom Weight Specified Below">Custom Weight Spec</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="stoneType">Stone Detail Insets</label>
+                    <select id="stoneType" onchange="syncInteractiveFormSummary()">
+                        <option value="Plain Solid Gold">Plain Solid Gold (No Insets)</option>
+                        <option value="Premium Zircon">Premium Zircon Settings</option>
+                        <option value="Real Certified Diamonds">Real Certified Diamonds</option>
+                        <option value="Traditional Polki / Kundan">Traditional Polki / Kundan Work</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="customNotes">Special Custom Requirements / Reference Photo Link</label>
+                    <input type="text" id="customNotes" placeholder="Example: Size 14, engraving details, or link to an inspiration image..." onkeyup="syncInteractiveFormSummary()">
+                </div>
+            </div>
+
+            <!-- Right Sticky Summary Card Panel (No Price Tags) -->
+            <div class="sticky-summary-card">
+                <h3>Order Specification</h3>
+                
+                <div class="summary-row">
+                    <span class="lbl">Category:</span>
+                    <span class="val" id="sumType">Bridal Set</span>
+                </div>
+                <div class="summary-row">
+                    <span class="lbl">Gold Karat:</span>
+                    <span class="val" id="sumKarat">22K Gold</span>
+                </div>
+                <div class="summary-row">
+                    <span class="lbl">Est. Weight:</span>
+                    <span class="val" id="sumWeight">1 Tola</span>
+                </div>
+                <div class="summary-row">
+                    <span class="lbl">Stone Inset:</span>
+                    <span class="val" id="sumStone">Plain Solid Gold</span>
+                </div>
+
+                <div class="market-notice-box">
+                    <strong>Sarafa Market Pricing Policy:</strong><br>
+                    Due to real-time market fluctuations, pricing is calculated manually by our master craftsman using the exact official market spot gold rate at your precise time of inquiry.
+                </div>
+
+                <button class="whatsapp-cta-btn" onclick="sendToAdnanArif()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 5px;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 12.008 0c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 12.004-11.951 12.004-.001 0-.001 0 0 0-2.002-.001-3.978-.5-5.765-1.447L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.742.002-2.602-1.01-5.05-2.85-6.892-1.84-1.842-4.29-2.856-6.889-2.858-5.442 0-9.866 4.372-9.87 9.746-.002 1.765.483 3.488 1.402 5.019l-.986 3.605 3.704-.98zM17.486 14.4c-.3-.149-1.772-.874-2.043-.973-.271-.099-.468-.149-.665.149-.197.297-.763.973-.934 1.168-.171.195-.341.218-.641.069-.3-.149-1.265-.465-2.41-1.485-.89-.792-1.492-1.77-1.666-2.068-.174-.297-.018-.458.13-.606.134-.133.3-.347.45-.52.149-.174.199-.297.299-.496.1-.198.05-.371-.025-.52-.075-.149-.665-1.609-.911-2.203-.24-.577-.483-.499-.665-.508-.171-.008-.368-.01-.565-.01-.197 0-.517.074-.787.371-.271.297-1.034 1.011-1.034 2.464 0 1.453 1.059 2.853 1.206 3.051.149.198 2.083 3.18 5.047 4.46.705.305 1.256.487 1.684.623.708.226 1.353.194 1.862.118.568-.085 1.772-.724 2.019-1.424.247-.699.247-1.299.173-1.424-.075-.124-.272-.198-.572-.347z"/></svg>
+                    Send Design to Adnan Arif
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Rehman Jewellers • Chobara, Sialkot, Pakistan. Handcrafted Excellence for Over 10 Years.</p>
+    </footer>
+
+    <!-- Form Interactivity Logic Scripts -->
+    <script>
+        function syncInteractiveFormSummary() {
+            document.getElementById('sumType').innerText = document.getElementById('jewelryType').value;
+            document.getElementById('sumKarat').innerText = document.getElementById('goldKarat').value;
+            document.getElementById('sumWeight').innerText = document.getElementById('goldWeight').value;
+            document.getElementById('sumStone').innerText = document.getElementById('stoneType').value;
+        }
+
+        function sendToAdnanArif() {
+            const phone = "923009442707";
+            const type = document.getElementById('jewelryType').value;
+            const karat = document.getElementById('goldKarat').value;
+            const weight = document.getElementById('goldWeight').value;
+            const stone = document.getElementById('stoneType').value;
+            const notes = document.getElementById('customNotes').value || "None provided";
+
+            let message = `Salam *Rehman Jewellers*,\n\n`;
+            message += `I am visiting your website and wish to custom build a piece with your 10 years of trusted expertise. Here are my design requirements:\n\n`;
+            message += `🔹 *Jewelry Category:* ${type}\n`;
+            message += `🔹 *Gold Karat Purity:* ${karat}\n`;
+            message += `🔹 *Estimated Target Weight:* ${weight}\n`;
+            message += `🔹 *Stone Accents:* ${stone}\n`;
+            message += `🔹 *Custom Specs / Image Link:* ${notes}\n\n`;
+            message += `Please review these structural selections and share an order plan and final pricing overview from your shop in Chobara, Sialkot.`;
+
+            window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
